@@ -1,6 +1,6 @@
 # Color Circles 🔵🔴🟡🟢
 
-Projeto simples em HTML, CSS e JavaScript que exibe quatro círculos coloridos (azul, vermelho, amarelo e verde) alinhados horizontalmente na tela.
+Projeto simples em HTML, CSS que exibe quatro círculos coloridos (azul, vermelho, amarelo e verde) alinhados horizontalmente na tela.
 
 ## 📋 Sobre o projeto
 
